@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Zoya Mehendi Arts Shop</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:Arial,sans-serif;
+  background:#fff8ee;
+  color:#321a14;
+  line-height:1.6;
+}
+
+header{
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:#210b08;
+  color:white;
+  padding:15px 6%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  color:#f3c970;
+  font-size:25px;
+  font-weight:bold;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin-left:18px;
+}
+
+.hero{
+  min-height:75vh;
+  background:linear-gradient(#210b08aa,#210b08aa);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:white;
+  padding:40px 20px;
+}
+
+.hero h1{
+  color:#f3c970;
+  font-size:55px;
+  margin-bottom:15px;
+}
+
+.hero p{
+  font-size:19px;
+  margin-bottom:20px;
+}
+
+.btn{
+  display:inline-block;
+  padding:13px 25px;
+  margin:6px;
+  border-radius:30px;
+  border:none;
+  text-decoration:none;
+  font-weight:bold;
+  cursor:pointer;
+  background:#7d1732;
+  color:white;
+}
+
+.green{
+  background:#16834a;
+}
+
+.gold{
+  background:#d6a13c;
+  color:#210b08;
+}
+
+section{
+  padding:70px 7%;
+}
+
+.heading{
+  text-align:center;
+  margin-bottom:35px;
+}
+
+.heading h2{
+  color:#7d1732;
+  font-size:38px;
+}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:white;
+  padding:25px;
+  text-align:center;
+  border-radius:18px;
+  border:1px solid #ead1a9;
+  box-shadow:0 8px 25px #00000012;
+}
+
+.card h3{
+  color:#7d1732;
+  margin:10px 0;
+}
+
+.about{
+  background:#f2e2cf;
+  text-align:center;
+}
+
+.pricing{
+  background:#f2e2cf;
+}
+
+.prices{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+
+.price{
+  background:white;
+  text-align:center;
+  border-radius:20px;
+  overflow:hidden;
+  border:1px solid #e3c287;
+}
+
+.price-head{
+  background:#7d1732;
+  color:white;
+  padding:15px;
+  font-weight:bold;
+}
+
+.price-body{
+  padding:25px;
+}
+
+.price-body h3{
+  color:#7d1732;
+  font-size:25px;
+}
+
+.amount{
+  color:#7d1732;
+  font-size:38px;
+  font-weight:bold;
+  margin:10px;
+}
+
+.price-body li{
+  list-style:none;
+  margin:7px;
+}
+
+.booking{
+  background:#f2e2cf;
+}
+
+.form-box{
+  max-width:650px;
+  margin:auto;
+  background:white;
+  padding:30px;
+  border-radius:20px;
+  border:1px solid #ead1a9;
+}
+
+input,
+select,
+textarea{
+  width:100%;
+  padding:13px;
+  margin:7px 0 15px;
+  border:1px solid #dfc39a;
+  border-radius:10px;
+}
+
+label{
+  font-weight:bold;
+}
+
+.payment{
+  background:#71152d;
+  color:white;
+  text-align:center;
+}
+
+.payment h2{
+  color:#f3c970;
+}
+
+.upi{
+  max-width:500px;
+  margin:auto;
+  background:white;
+  color:#321a14;
+  padding:30px;
+  border-radius:20px;
+}
+
+.upi-id{
+  color:#7d1732;
+  font-size:23px;
+  font-weight:bold;
+  background:#fff3dc;
+  padding:12px;
+  border-radius:10px;
+  margin:15px 0;
+}
+
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:15px;
+}
+
+.gallery div{
+  height:230px;
+  border-radius:18px;
+  background:linear-gradient(135deg,#7d1732,#d6a13c);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:white;
+  font-size:24px;
+  font-weight:bold;
+}
+
+.feedback{
+  background:#fff8ee;
+}
+
+.review{
+  max-width:650px;
+  margin:15px auto;
+  padding:18px;
+  background:white;
+  border-radius:15px;
+  border:1px solid #ead1a9;
+}
+
+.stars{
+  color:#d6a13c;
+  font-size:20px;
+}
+
+.contact{
+  background:#fff0dc;
+  text-align:center;
+}
+
+footer{
+  background:#210b08;
+  color:white;
+  text-align:center;
+  padding:30px;
+}
+
+footer strong{
+  color:#f3c970;
+}
+
+@media(max-width:800px){
+
+  header{
+    flex-direction:column;
+    gap:10px;
+  }
+
+  nav a{
+    margin:5px;
+    font-size:13px;
+  }
+
+  .hero h1{
+    font-size:40px;
+  }
+
+  .prices{
+    grid-template-columns:1fr;
+  }
+
+  .gallery{
+    grid-template-columns:1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+🌿 Zoya Mehendi Arts
+</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#price">Price</a>
+<a href="#booking">Booking</a>
+<a href="#payment">Payment</a>
+<a href="#feedback">Feedback</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+
+<div>
+
+<h1>Zoya Mehendi Arts Shop</h1>
+
+<p>
+Beautiful Mehendi, Beautiful Moments ✨
+</p>
+
+<p>
+Bridal • Arabic • Traditional • Custom Designs
+</p>
+
+<a class="btn gold" href="#price">
+View Price
+</a>
+
+<a class="btn green" href="#booking">
+Book Online
+</a>
+
+</div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="about">
+
+<div class="heading">
+
+<h2>About Zoya Mehendi Arts</h2>
+
+</div>
+
+<p>
+Zoya Mehendi Arts Shop was established in 2024.
+</p>
+
+<p>
+We provide beautiful mehendi designs for weddings,
+festivals, bridal functions and special occasions.
+</p>
+
+<p>
+📍 Garhwa–Ranka Road, Garhwa, Jharkhand
+</p>
+
+</section>
+
+
+<!-- SERVICES -->
+
+<section id="services">
+
+<div class="heading">
+
+<h2>Our Services</h2>
+
+</div>
+
+<div class="cards">
+
+<div class="card">
+<div>👰</div>
+<h3>Bridal Mehendi</h3>
+<p>
+Beautiful detailed designs for brides.
+</p>
+</div>
+
+<div class="card">
+<div>🌿</div>
+<h3>Arabic Mehendi</h3>
+<p>
+Elegant Arabic mehendi designs.
+</p>
+</div>
+
+<div class="card">
+<div>✨</div>
+<h3>Traditional Mehendi</h3>
+<p>
+Traditional designs for festivals.
+</p>
+</div>
+
+<div class="card">
+<div>🎨</div>
+<h3>Custom Designs</h3>
+<p>
+Personalized mehendi according to your choice.
+</p>
+</div>
+
+<div class="card">
+<div>🌸</div>
+<h3>Mehendi Products</h3>
+<p>
+Mehendi cones and related products.
+</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PRICE -->
+
+<section class="pricing" id="price">
+
+<div class="heading">
+
+<h2>Price List</h2>
+
+</div>
+
+<div class="prices">
+
+
+<div class="price">
+
+<div class="price-head">
+POPULAR
+</div>
+
+<div class="price-body">
+
+<h3>599 ONLY</h3>
+
+<div class="amount">
+₹599
+</div>
+
+<ul>
+<li>✓ Simple Designs</li>
+<li>✓ Small Functions</li>
+<li>✓ Quick & Elegant</li>
+</ul>
+
+<a
+class="btn green"
+href="#booking"
+onclick="selectPackage('₹599 Only')">
+
+Book ₹599
+
+</a>
+
+</div>
+
+</div>
+
+
+
+<div class="price">
+
+<div class="price-head">
+BEST VALUE
+</div>
+
+<div class="price-body">
+
+<h3>COMBO</h3>
+
+<div class="amount">
+₹999
+</div>
+
+<ul>
+<li>✓ Front & Back Hand</li>
+<li>✓ Full Hand Mehendi</li>
+<li>✓ Detailed Designs</li>
+</ul>
+
+<a
+class="btn green"
+href="#booking"
+onclick="selectPackage('Combo ₹999')">
+
+Book ₹999
+
+</a>
+
+</div>
+
+</div>
+
+
+
+<div class="price">
+
+<div class="price-head">
+PREMIUM
+</div>
+
+<div class="price-body">
+
+<h3>HAND PREMIUM</h3>
+
+<div class="amount">
+₹1,999
+</div>
+
+<ul>
+<li>✓ Premium Quality</li>
+<li>✓ Highly Detailed</li>
+<li>✓ Bridal / Special Occasion</li>
+</ul>
+
+<a
+class="btn green"
+href="#booking"
+onclick="selectPackage('Hand Premium ₹1,999')">
+
+Book ₹1,999
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- BOOKING -->
+
+<section class="booking" id="booking">
+
+<div class="heading">
+
+<h2>Online Booking</h2>
+
+</div>
+
+<div class="form-box">
+
+<form id="bookingForm">
+
+<label>Name</label>
+
+<input
+id="bname"
+required
+placeholder="Your Name"
+>
+
+
+<label>Mobile Number</label>
+
+<input
+id="bphone"
+required
+type="tel"
+placeholder="Your Mobile Number"
+>
+
+
+<label>Event Date</label>
+
+<input
+id="bdate"
+required
+type="date"
+>
+
+
+<label>Preferred Time</label>
+
+<input
+id="btime"
+required
+type="time"
+>
+
+
+<label>Select Package</label>
+
+<select id="bpackage" required>
+
+<option value="">
+Select Package
+</option>
+
+<option>
+₹599 Only
+</option>
+
+<option>
+Combo ₹999
+</option>
+
+<option>
+Hand Premium ₹1,999
+</option>
+
+<option>
+Custom / Bridal
+</option>
+
+</select>
+
+
+<label>Special Request</label>
+
+<textarea
+id="bnote"
+rows="4"
+placeholder="Tell us about your event"
+></textarea>
+
+
+<button
+class="btn green"
+type="submit">
+
+📲 Send Booking on WhatsApp
+
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+
+<!-- PAYMENT -->
+
+<section class="payment" id="payment">
+
+<div class="heading">
+
+<h2>💳 UPI Payment</h2>
+
+</div>
+
+<div class="upi">
+
+<p>
+Pay using any UPI app
+</p>
+
+<div class="upi-id">
+
+7367805512@ybl
+
+</div>
+
+<p>
+Please verify the recipient name in your UPI app before payment.
+</p>
+
+<br>
+
+<a
+class="btn gold"
+href="upi://pay?pa=7367805512@ybl&pn=Zoya%20Mehendi%20Arts&cu=INR">
+
+💳 Open UPI App
+
+</a>
+
+<br>
+
+<a
+class="btn green"
+target="_blank"
+href="https://wa.me/917367805512?text=Hello%20Zoya%20Mehendi%20Arts%2C%20I%20have%20made%20a%20UPI%20payment.%20Please%20confirm.">
+
+📲 Send Payment Confirmation
+
+</a>
+
+<p style="font-size:13px;margin-top:15px">
+
+Payment verification is done by the shop.
+This website does not automatically verify payments.
+
+</p>
+
+</div>
+
+</section>
+
+
+<!-- GALLERY -->
+
+<section>
+
+<div class="heading">
+
+<h2>Our Gallery</h2>
+
+</div>
+
+<div class="gallery">
+
+<div>
+🌿 Mehendi Art
+</div>
+
+<div>
+👰 Bridal Mehendi
+</div>
+
+<div>
+✨ Custom Designs
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FEEDBACK -->
+
+<section class="feedback" id="feedback">
+
+<div class="heading">
+
+<h2>⭐ Customer Feedback</h2>
+
+</div>
+
+<div class="form-box">
+
+<form id="feedbackForm">
+
+<label>Your Name</label>
+
+<input
+id="fname"
+required
+placeholder="Your Name"
+>
+
+
+<label>Rating</label>
+
+<select id="rating" required>
+
+<option value="">
+Choose Rating
+</option>
+
+<option value="5">
+★★★★★ 5/5
+</option>
+
+<option value="4">
+★★★★☆ 4/5
+</option>
+
+<option value="3">
+★★★☆☆ 3/5
+</option>
+
+<option value="2">
+★★☆☆☆ 2/5
+</option>
+
+<option value="1">
+★☆☆☆☆ 1/5
+</option>
+
+</select>
+
+
+<label>Your Feedback</label>
+
+<textarea
+id="ftext"
+required
+rows="4"
+placeholder="Write your experience"
+></textarea>
+
+
+<button
+class="btn"
+type="submit">
+
+⭐ Submit Feedback
+
+</button>
+
+</form>
+
+</div>
+
+
+<div id="reviews"></div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+<div class="heading">
+
+<h2>Contact Us</h2>
+
+</div>
+
+<p>
+📍 Garhwa–Ranka Road,
+Garhwa, Jharkhand
+</p>
+
+<p>
+📞 7367805512
+</p>
+
+<p>
+🕘 9:00 AM – 8:00 PM
+</p>
+
+<a
+class="btn green"
+target="_blank"
+href="https://wa.me/917367805512">
+
+💬 WhatsApp
+
+</a>
+
+<a
+class="btn"
+href="tel:7367805512">
+
+📞 Call Now
+
+</a>
+
+</section>
+
+
+<footer>
+
+<p>
+<strong>
+Zoya Mehendi Arts Shop
+</strong>
+</p>
+
+<p>
+Beautiful Mehendi, Beautiful Moments ❤️
+</p>
+
+<p>
+© 2026 Zoya Mehendi Arts Shop
+</p>
+
+</footer>
+
+
+<script>
+
+function selectPackage(packageName){
+
+setTimeout(function(){
+
+document.getElementById("bpackage").value =
+packageName;
+
+},100);
+
+}
+
+
+/* ONLINE BOOKING */
+
+document
+.getElementById("bookingForm")
+.addEventListener("submit",function(event){
+
+event.preventDefault();
+
+let name =
+document.getElementById("bname").value;
+
+let phone =
+document.getElementById("bphone").value;
+
+let date =
+document.getElementById("bdate").value;
+
+let time =
+document.getElementById("btime").value;
+
+let packageName =
+document.getElementById("bpackage").value;
+
+let note =
+document.getElementById("bnote").value;
+
+let message =
+
+"Hello Zoya Mehendi Arts!%0A%0A"+
+"*ONLINE BOOKING REQUEST*%0A"+
+"Name: "+encodeURIComponent(name)+"%0A"+
+"Mobile: "+encodeURIComponent(phone)+"%0A"+
+"Date: "+encodeURIComponent(date)+"%0A"+
+"Time: "+encodeURIComponent(time)+"%0A"+
+"Package: "+encodeURIComponent(packageName)+"%0A"+
+"Special Request: "+encodeURIComponent(note || "None")+
+"%0A%0APlease confirm availability.";
+
+window.open(
+"https://wa.me/917367805512?text="+message,
+"_blank"
+);
+
+});
+
+
+/* FEEDBACK */
+
+function showReviews(){
+
+let reviews =
+JSON.parse(
+localStorage.getItem("zoyaReviews") || "[]"
+);
+
+let box =
+document.getElementById("reviews");
+
+if(reviews.length === 0){
+
+box.innerHTML =
+"<div class='review'>No reviews submitted yet.</div>";
+
+return;
+
+}
+
+box.innerHTML = "";
+
+reviews.reverse().forEach(function(review){
+
+let div =
+document.createElement("div");
+
+div.className="review";
+
+div.innerHTML =
+
+"<b>"+review.name+"</b>"+
+"<div class='stars'>"+
+review.stars+
+"</div>"+
+"<p>"+
+review.text+
+"</p>";
+
+box.appendChild(div);
+
+});
+
+}
+
+
+document
+.getElementById("feedbackForm")
+.addEventListener("submit",function(event){
+
+event.preventDefault();
+
+let name =
+document.getElementById("fname").value;
+
+let rating =
+Number(document.getElementById("rating").value);
+
+let text =
+document.getElementById("ftext").value;
+
+let reviews =
+JSON.parse(
+localStorage.getItem("zoyaReviews") || "[]"
+);
+
+reviews.push({
+
+name:name,
+
+stars:
+"★".repeat(rating)+
+"☆".repeat(5-rating),
+
+text:text
+
+});
+
+localStorage.setItem(
+"zoyaReviews",
+JSON.stringify(reviews)
+);
+
+this.reset();
+
+showReviews();
+
+alert(
+"Thank you for your feedback! ⭐"
+);
+
+});
+
+
+showReviews();
+
+</script>
+
+</body>
+</html>
